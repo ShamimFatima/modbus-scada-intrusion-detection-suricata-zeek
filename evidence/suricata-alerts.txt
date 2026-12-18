@@ -1,0 +1,2 @@
+1000001 SCADA Modbus Write Single Coil FC5
+1000002 SCADA Modbus Write Single Register FC6

@@ -1,0 +1,9 @@
+# Nmap 7.94SVN scan initiated Fri Dec 18 09:02:14 2026 as: nmap -Pn -p 5020 --script modbus-discover -oN evidence/conpot-modbus-scan.txt 172.30.0.20
+Nmap scan report for ip-172-30-0-20.ec2.internal (172.30.0.20)
+Host is up (0.000038s latency).
+
+PORT     STATE SERVICE
+5020/tcp open  zenginkyo-1
+MAC Address: 46:5C:EE:31:11:23 (Unknown)
+
+# Nmap done at Fri Dec 18 09:02:15 2026 -- 1 IP address (1 host up) scanned in 0.13 seconds
